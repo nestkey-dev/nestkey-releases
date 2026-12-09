@@ -1,0 +1,11 @@
+{
+  "version": "2.13.0",
+  "notes": "Nestkey 2.13.0",
+  "pub_date": "2026-12-10T10:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/nestkey-dev/nestkey/releases/download/v2.13.0/Nestkey_2.13.0_x64-setup.exe"
+    }
+  }
+}

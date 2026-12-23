@@ -1,11 +1,11 @@
 {
-  "version": "2.13.1",
-  "notes": "Nestkey 2.13.1",
-  "pub_date": "2026-12-23T00:48:54Z",
+  "version": "2.13.2",
+  "notes": "Nestkey 2.13.2",
+  "pub_date": "2026-12-23T15:23:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWVZYWSs2WklLYm4wV0xqSFh6Z3duZHZoYVZ0d0pkNUl4c25PNy9CcXhja3JROGx5NzBnQlBTWU9tN0t5NWFiaFkvY2xPdjgwbkQ1R0M0aEZnVHRTMGg4RFVmWFNkZndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2OTI5CWZpbGU6TmVzdGtleV8yLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTMuMQo4WjlDUjFaYkdUOXpRM2hvdjB0TkNQQkhWSi9xV0UrODZQcDY4ZTlBWXdrOUowd3ord0tWKytxRXNGbkxnNkVEUVN2dVpNc2N6b3U3NVFDOWlndzlDQT09Cg==",
-      "url": "https://github.com/nestkey-dev/nestkey/releases/download/v2.13.1/Nestkey_2.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWVZYWSs2WklLYm83dEZXSFVlazloOXBtY1hIaWgzbkh4ckxod0FsbjdrZFVyb3QvVm00MzEwT09nZTVlc2E0bERZNjZOWCthdkl5ZDc2RTl0aENLWUhlMnBVL0VxZGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5MzgzCWZpbGU6TmVzdGtleV8yLjEzLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTMuMgpNalE0emtkTXpabmhBZVk1WEF5VlNDRjNXSmdNVnY5cGpNcHdRMzNjeGEvcjlvV3c2WFBNVWpBVlNuUjhIRS9NZmkyN3o2QXZoc1hwdzBBSUQ2V3BBZz09Cg==",
+      "url": "https://github.com/nestkey-dev/nestkey/releases/download/v2.13.2/Nestkey_2.13.2_x64-setup.exe"
     }
   }
 }
